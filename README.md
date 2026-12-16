@@ -14,7 +14,9 @@ The app installs as `/Applications/Matter.app`. If another Matter.app is already
 brew install --cask denis-fadeev/tap/matter
 ```
 
-Open Matter and sign in using your Mattermost server URL, username or email, and password. The app stores the session token in Keychain and caches messages and media locally.
+Open Matter and sign in using your Mattermost server URL, username or email, and password. Matter stores the session token and encryption key in Keychain. It encrypts local messages, drafts, preferences and cached images. Cached videos and files you save to Downloads remain unencrypted.
+
+This release does not import unencrypted sessions from early builds. If you signed in on build 1751, save any pending work and sign out before upgrading.
 
 ## Update
 
