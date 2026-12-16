@@ -20,11 +20,13 @@ This release does not import unencrypted sessions from early builds. If you sign
 
 ## Update
 
-Quit Matter, then run
+Starting with build 1757, Matter checks for updates roughly once an hour while running. It downloads signed updates in the background and installs them when you quit Matter (Command-Q). Closing the window keeps Matter running. The next launch uses the installed update.
+
+If you installed an earlier build via Homebrew, quit Matter and run this once to get automatic updates
 
 ```sh
 brew update
-brew upgrade --cask denis-fadeev/tap/matter
+brew upgrade --cask --greedy denis-fadeev/tap/matter
 ```
 
 ## Uninstall

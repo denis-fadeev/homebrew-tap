@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>Matter</title>
+    <sparkle:bundleIdentifier>com.local.MatterPublic</sparkle:bundleIdentifier>
+    <item>
+      <title>Matter 0.2.0.1757</title>
+      <sparkle:version>1757</sparkle:version>
+      <sparkle:shortVersionString>0.2.0.1757</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/denis-fadeev/homebrew-tap/releases/download/v0.2.0.1757/Matter-0.2.0.1757.zip" sparkle:edSignature="3+UgizQ/uy/uNW/lxkwJ1BZSR+uJugjbk3K1w3obExlM/qk3UEX4+Ed4wtVosczV189pwEGuSp1O5GfXzWvGCw==" length="10218208" type="application/octet-stream"></enclosure>
+    </item>
+  </channel>
+</rss><!-- sparkle-signatures:
+edSignature: ZT9wJeGeOXeeXtg9w6Hmw/RbokG5fUxeyq0SIjSl5NJh0+ALfzWlLAMKOuj3ww9RRx5BI0IE0ak6MWpBj8ROCQ==
+length: 1064
+-->
