@@ -5,14 +5,14 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Matter</title>
     <sparkle:bundleIdentifier>com.local.MatterPublic</sparkle:bundleIdentifier>
     <item>
-      <title>Matter 0.2.1.1769</title>
-      <sparkle:version>1769</sparkle:version>
-      <sparkle:shortVersionString>0.2.1.1769</sparkle:shortVersionString>
+      <title>Matter 0.2.1.1770</title>
+      <sparkle:version>1770</sparkle:version>
+      <sparkle:shortVersionString>0.2.1.1770</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/denis-fadeev/homebrew-tap/releases/download/v0.2.1.1769/Matter-0.2.1.1769.zip" sparkle:edSignature="lcBtzNndmPVFAdd0DjsNXyTZM+3zDzVGgQEBgfIyhl7xunkycf/gozrcRsJm9Gxd/ot9xRmBY5Qsl5DhoJJ2CQ==" length="10247963" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/denis-fadeev/homebrew-tap/releases/download/v0.2.1.1770/Matter-0.2.1.1770.zip" sparkle:edSignature="y1H/uIiicVj81ET6EeA0CrET9qjgSRooYcMC95kthGkGTpjRvfl+lmhHfsApIAlvQFaRM15NjsdhDwOU5I7yCA==" length="10248145" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Oa3BvO5nePPm/pyq1JFZO03uZ4I2qUrqKjrPeBkezO2TcrIaciDThpwaCZgdnnqF3qu7tAayH6X1/SpioPWqAA==
+edSignature: migFiaZsUN5qnMcI3JMtsiOGklLzzqvB6OI9kZeZ8LNQedcMFS//EmFlvVO3KMQV8Yl+Ud/67yb4O5Qz/avvCA==
 length: 1064
 -->
