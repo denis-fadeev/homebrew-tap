@@ -1,8 +1,8 @@
 cask "matter" do
-  version "0.2.1.1770"
-  sha256 "69eaf5306b8012a1c15feb7bd11fa11eca8ffc8ed10c8dcc03f2a60c6dfed4c9"
+  version "0.2.1.1771"
+  sha256 "3bcdf5cdb6b900ccb27111f1c22ca06c7caa1a1eee3150395516392da73dbb94"
 
-  url "https://github.com/denis-fadeev/homebrew-tap/releases/download/v0.2.1.1770/Matter-0.2.1.1770.zip"
+  url "https://github.com/denis-fadeev/homebrew-tap/releases/download/v0.2.1.1771/Matter-0.2.1.1771.zip"
   name "Matter"
   desc "Native macOS client for Mattermost"
   homepage "https://github.com/denis-fadeev/homebrew-tap"
