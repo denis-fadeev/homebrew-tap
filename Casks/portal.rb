@@ -1,13 +1,12 @@
 cask "portal" do
-  version "0.1.136"
-  sha256 "6d2fbb9637591927e5d6c9183c607adaf73c68ea3fd31a4e38799e6351b6e122"
+  version "1.0.293"
+  sha256 "101ecb99af3b223be75f5e5adb8c7dce5192e762bb67c128b6659322918d775c"
 
   url "https://github.com/denis-fadeev/homebrew-tap/releases/download/portal-v#{version}/Portal-#{version}.zip"
   name "Portal"
   desc "Transfer files between iPhone and Mac over the local network"
   homepage "https://portal.fadeev.fun/mac"
 
-  depends_on arch: :arm64
   depends_on macos: :ventura
 
   app "Portal.app"
