@@ -1,38 +1,13 @@
 # Matter for macOS
 
-A native Mattermost client for Apple silicon Macs running macOS 15 or later.
+[Download Matter](https://matter.fadeev.fun/Matter.dmg) for Apple silicon Macs running macOS 15 or later. Open the disk image and drag Matter to Applications.
 
-## Before installing
+Matter checks for signed updates while running and installs them when you quit with Command-Q. Closing the window keeps Matter running. If you installed build 1757 or later through Homebrew, keep the app installed. No migration is required.
 
-This build has an Apple Development signature and is **not notarized**. The cask verifies the download against its SHA-256 checksum and removes the macOS quarantine attribute from Matter.app, bypassing the usual Gatekeeper download check. Install only if you trust the publisher. You can [inspect the cask](Casks/matter.rb) first.
+For builds older than 1757, save pending work, sign out, quit Matter and install the current version from the disk image. Early unencrypted sessions are not imported.
 
-The app installs as `/Applications/Matter.app`. If another Matter.app is already installed there, do not overwrite it.
+This repository hosts the [Sparkle feed](appcast.xml) and release downloads for existing installations.
 
-## Install
-
-```sh
-brew install --cask denis-fadeev/tap/matter
-```
+## Sign in
 
 Open Matter and sign in using your Mattermost server URL, username or email, and password. Matter stores the session token and encryption key in Keychain. It encrypts local messages, drafts, preferences and cached images. Cached videos and files you save to Downloads remain unencrypted.
-
-This release does not import unencrypted sessions from early builds. If you signed in on build 1751, save any pending work and sign out before upgrading.
-
-## Update
-
-Starting with build 1757, Matter checks for updates roughly once an hour while running. It downloads signed updates in the background and installs them when you quit Matter (Command-Q). Closing the window keeps Matter running. The next launch uses the installed update.
-
-If you installed an earlier build via Homebrew, quit Matter and run this once to get automatic updates
-
-```sh
-brew update
-brew upgrade --cask --greedy denis-fadeev/tap/matter
-```
-
-## Uninstall
-
-```sh
-brew uninstall --cask denis-fadeev/tap/matter
-```
-
-Uninstalling leaves local data in place. Sign out first to end your session.
