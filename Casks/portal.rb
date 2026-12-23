@@ -12,8 +12,8 @@ cask "portal" do
 
   app "Portal.app"
 
-  postflight do
-    system_command "/usr/bin/codesign", args: ["--verify", "--strict", "--deep", "#{appdir}/Portal.app"]
-    system_command "/usr/bin/xattr", args: ["-d", "com.apple.quarantine", "#{appdir}/Portal.app"]
+  postflight_steps do
+    run "/usr/bin/codesign", args: ["--verify", "--strict", "--deep", "{{appdir}}/Portal.app"]
+    run "/usr/bin/xattr", args: ["-d", "com.apple.quarantine", "{{appdir}}/Portal.app"], writable_paths: ["Portal.app"], writable_base: :appdir
   end
 end
